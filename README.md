@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1260-shift-2d-grid](https://github.com/MidnightMorgan2748/Leetcode-MidnightMorgan/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/MidnightMorgan2748/Leetcode-MidnightMorgan/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/MidnightMorgan2748/Leetcode-MidnightMorgan/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/MidnightMorgan2748/Leetcode-MidnightMorgan/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MidnightMorgan2748/Leetcode-MidnightMorgan/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/MidnightMorgan2748/Leetcode-MidnightMorgan/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/MidnightMorgan2748/Leetcode-MidnightMorgan/tree/master/1406-stone-game-iii) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/MidnightMorgan2748/Leetcode-MidnightMorgan/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1096-brace-expansion-ii](https://github.com/MidnightMorgan2748/Leetcode-MidnightMorgan/tree/master/1096-brace-expansion-ii) |
 | [1128-number-of-equivalent-domino-pairs](https://github.com/MidnightMorgan2748/Leetcode-MidnightMorgan/tree/master/1128-number-of-equivalent-domino-pairs) |
+| [1357-apply-discount-every-n-orders](https://github.com/MidnightMorgan2748/Leetcode-MidnightMorgan/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/MidnightMorgan2748/Leetcode-MidnightMorgan/tree/master/1386-cinema-seat-allocation) |
 | [1436-destination-city](https://github.com/MidnightMorgan2748/Leetcode-MidnightMorgan/tree/master/1436-destination-city) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/MidnightMorgan2748/Leetcode-MidnightMorgan/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -658,6 +660,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/MidnightMorgan2748/Leetcode-MidnightMorgan/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/MidnightMorgan2748/Leetcode-MidnightMorgan/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
