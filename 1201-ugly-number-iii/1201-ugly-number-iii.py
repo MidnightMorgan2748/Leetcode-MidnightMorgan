@@ -5,7 +5,7 @@ class Solution:
         ac = a * c // gcd(a, c)
         bc = b * c // gcd(b, c)
         abc = ab * c // gcd(ab, c)
-
+                
         def count(x):
             return x // a + x // b + x // c - x // ab - x // ac - x // bc + x // abc
 
